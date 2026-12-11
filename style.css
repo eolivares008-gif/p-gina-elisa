@@ -1,0 +1,140 @@
+/* =========== ESTILOS GENERALES =========== */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+    color: #222222;
+    margin: 0;
+}
+
+h1 {
+    color: navy;
+    margin-top: 24px;
+}
+
+header h1 {
+    color: white;
+    margin-top: 0;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+/* =========== CAJAS Y DESTACADOS =========== */
+.box {
+    background-color: aliceblue;
+    border: 2px solid navy;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+.destacado {
+    color: darkred;
+    font-weight: bold;
+}
+
+/* =========== IMÁGENES =========== */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin: 0;
+}
+
+/* =========== TABLAS =========== */
+table {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #666666;
+    padding: 8px;
+}
+
+th {
+    background-color: aliceblue;
+}
+
+/* =========== REDES SOCIALES =========== */
+.redes-sociales a {
+    color: white;
+    font-size: 26px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.instagram:hover { color: #E1306C; }
+.tiktok:hover    { color: #25F4EE; }
+.facebook:hover  { color: #1877F2; }
+.youtube:hover   { color: #FF0000; }
+.whatsapp:hover  { color: #25D366; }
+
+/* =========== GALERÍA INTERACTIVA =========== */
+.imagen-galeria {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.imagen-galeria:hover {
+    transform: scale(1.03);
+}
+
+/* =========== TIENDA Y CARRITO =========== */
+#tarjetaProducto {
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+#tarjetaProducto:hover {
+    transform: translateY(-4px);
+}
+
+#listaCarrito li {
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+/* =========== FOTOS DE TESTIMONIOS =========== */
+.foto-testimonio {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+}
+
+/* =========== CARRUSEL =========== */
+#carrusel {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+#carrusel .carousel-item img {
+    margin: 0;
+    height: 450px;
+    object-fit: cover;
+}
+
+/* =========== DISEÑO RESPONSIVO =========== */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    #carrusel .carousel-item img {
+        height: 260px;
+    }
+}

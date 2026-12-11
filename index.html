@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Página de Elisa | Cine y Cocina</title>
+
+    <meta name="description" content="Página de Elisa, donde comparto mis gustos por el cine, la música, la cocina y la repostería.">
+    <meta name="keywords" content="Elisa, cine, cocina, repostería, música">
+    <meta name="author" content="Elisa Olivares de la Serna">
+    <meta name="copyright" content="© 2026 Elisa Olivares de la Serna. Todos los derechos reservados.">
+
+    <!-- CSS de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="container my-4">
+
+        <!-- ============ ENCABEZADO ============ -->
+        <header id="inicio" class="bg-info text-white text-center p-5 rounded-4 shadow mb-4">
+            <p class="text-white text-uppercase fw-semibold mb-1">Mi espacio personal</p>
+            <h1 class="display-5 fw-bold">Bienvenido a la página de Elisa</h1>
+            <p class="lead">Cocina, repostería, cine y buena música</p>
+            <a href="#pasatiempos" class="btn btn-primary btn-lg mt-2 shadow-sm">
+                Conoce mis gustos
+            </a>
+        </header>
+
+        <!-- ============ ALERTA ============ -->
+        <div class="alert alert-info alert-dismissible fade show mt-4 mb-4 p-3 shadow-sm" role="alert">
+            <i class="bi bi-stars me-2"></i>
+            <strong>¡Bienvenido!</strong> Aquí comparto mis gustos por la cocina, la música y el cine.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar alerta"></button>
+        </div>
+
+        <!-- ============ MENÚ DE NAVEGACIÓN ============ -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white rounded-3 shadow-sm mb-4 px-3"
+             aria-label="Secciones de la página">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold text-primary" href="#inicio">
+                    <i class="bi bi-cup-hot me-1"></i> Página de Elisa
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Abrir o cerrar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="menu">
+                    <div class="navbar-nav gap-2 my-2 my-lg-0">
+                        <a href="#galeriaInteractiva" class="btn btn-outline-primary btn-sm">Galería</a>
+                        <a href="#tienda" class="btn btn-outline-dark btn-sm">Repostería / Tienda</a>
+                        <a href="#pasatiempos" class="btn btn-primary btn-sm">Mis pasatiempos</a>
+                        <a href="#comidas" class="btn btn-success btn-sm">Mis comidas</a>
+                        <a href="#planes" class="btn btn-warning btn-sm">Mis planes</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ============ PRESENTACIÓN ============ -->
+        <section class="box rounded-4 shadow-sm">
+            <h2 class="h4 text-primary fw-bold">Un poco sobre mí</h2>
+            <p class="mb-2">Me gusta mucho <span class="destacado">cocinar y hornear</span>, además de disfrutar el cine y salir con amigos.</p>
+            <ul class="mb-0">
+                <li><strong>Comida favorita:</strong> La pasta.</li>
+                <li><strong>Próximo estreno en cine:</strong> <em>Clayface</em>.</li>
+                <li><strong>Canción favorita:</strong> <em>"Hungry Eyes"</em> - Eric Carmen.</li>
+            </ul>
+        </section>
+
+        <!-- ============ CARRUSEL ============ -->
+        <section class="mt-4">
+            <h2 class="text-primary mb-3">Mis imágenes favoritas</h2>
+
+            <div id="carrusel" class="carousel slide bg-dark shadow" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+                    <button type="button" data-bs-target="#carrusel" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+                    <button type="button" data-bs-target="#carrusel" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://i.pinimg.com/236x/28/73/be/2873be834fc078ba0a32543be5c50dcd.jpg"
+                             class="d-block w-100"
+                             alt="Imagen de restaurante">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://s1.significados.com/foto/cine-og.jpg"
+                             class="d-block w-100"
+                             alt="Imagen de cine">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://i.pinimg.com/236x/a7/b2/0b/a7b20b9ba5a4728d68c6b89b8e0be7e2.jpg"
+                             class="d-block w-100"
+                             alt="Imagen de cocina y repostería">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#carrusel"
+                        data-bs-slide="prev"
+                        aria-label="Imagen anterior">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+
+                <button class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#carrusel"
+                        data-bs-slide="next"
+                        aria-label="Imagen siguiente">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ============ GALERÍA INTERACTIVA ============ -->
+        <section id="galeriaInteractiva" class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+            <h2 class="text-primary">Mi galería interactiva</h2>
+            <p class="text-muted">Agrega imágenes de postres, películas o música pegando su enlace web (URL).</p>
+
+            <label for="urlImagen" class="form-label fw-semibold">Dirección de la imagen (URL)</label>
+            <div class="input-group mb-3">
+                <input type="url"
+                       class="form-control"
+                       id="urlImagen"
+                       placeholder="https://ejemplo.com/imagen.jpg">
+                <button type="button" class="btn btn-primary" id="agregarImagen">
+                    <i class="bi bi-image me-1"></i> Agregar imagen
+                </button>
+            </div>
+
+            <div id="contenedorGaleria" class="row row-cols-1 row-cols-md-3 g-3"></div>
+        </section>
+
+        <!-- ============ TARJETAS (EN CUADRÍCULA RESPONSIVA) ============ -->
+        <section class="mt-4">
+            <h2 class="text-primary mb-3">Acerca de mis gustos</h2>
+
+            <div class="row g-3">
+                <!-- TARJETA BÁSICA -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-primary">Mi pasión por la cocina</h5>
+                            <p class="card-text flex-grow-1">
+                                Me gusta mucho cocinar y hornear. Disfruto preparar recetas nuevas, especialmente postres y repostería.
+                            </p>
+                            <a href="#comidas" class="btn btn-primary mt-auto">
+                                Conoce mis comidas
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA REPOSTERÍA -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm overflow-hidden">
+                        <img src="https://i.pinimg.com/236x/a7/b2/0b/a7b20b9ba5a4728d68c6b89b8e0be7e2.jpg"
+                             alt="Imagen de cocina y repostería"
+                             class="card-img-top">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Repostería</h5>
+                            <p class="card-text flex-grow-1">
+                                Una de las cosas que más disfruto es hornear pasteles, preparar tartas y probar recetas dulces.
+                            </p>
+                            <a href="#pasatiempos" class="btn btn-secondary mt-auto">
+                                Conoce mis pasatiempos
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA CINE -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm overflow-hidden">
+                        <img src="https://s1.significados.com/foto/cine-og.jpg"
+                             alt="Imagen de cine"
+                             class="card-img-top">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Mi gusto por el cine</h5>
+                            <p class="card-text flex-grow-1">
+                                Me gusta mucho ir al cine y ver películas. Próximamente me gustaría ver <em>Clayface</em>.
+                            </p>
+                            <a href="#planes" class="btn btn-success mt-auto">
+                                Conoce mis planes
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA MÚSICA -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 border-warning border-3 rounded-4 shadow-sm overflow-hidden">
+                        <div class="card-header bg-warning text-dark fw-bold text-center">
+                            La música en mi día a día
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800"
+                             alt="Concierto y música"
+                             class="card-img-top">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Mis gustos musicales</h5>
+                            <p class="card-text flex-grow-1">
+                                Me gusta mucho escuchar música. Una de mis canciones favoritas es <em>Hungry Eyes</em> de Eric Carmen.
+                            </p>
+                            <a href="#pasatiempos" class="btn btn-danger mt-auto">
+                                Conoce mis pasatiempos
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TIENDA Y CARRITO DE REPOSTERÍA ============ -->
+        <section id="tienda" class="mt-4">
+            <h2 class="text-primary">Repostería de Elisa</h2>
+            <p class="text-muted">Prueba mis postres caseros hechos con mucho cariño</p>
+
+            <div class="row justify-content-center g-4 align-items-start">
+                <!-- Producto -->
+                <div class="col-12 col-md-6 col-lg-5">
+                    <div class="card shadow-sm" id="tarjetaProducto">
+                        <img src="https://i.pinimg.com/236x/a7/b2/0b/a7b20b9ba5a4728d68c6b89b8e0be7e2.jpg"
+                             class="img-fluid mx-auto mt-3 rounded-3"
+                             width="200"
+                             alt="Caja de postres artesanales de Elisa">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Caja de Tartas y Pasteles Caseros</h5>
+                            <p class="card-text text-muted">Repostería artesanal recién horneada (6 piezas)</p>
+                            <h4 class="text-success fw-bold mb-3">$250.00 MXN</h4>
+
+                            <p id="mensajeProducto"
+                               class="fw-bold"
+                               style="display: none;"
+                               aria-live="polite">
+                            </p>
+
+                            <div class="d-grid gap-2 d-sm-flex justify-content-center">
+                                <button type="button" class="btn btn-success" id="seleccionarProducto">
+                                    <i class="bi bi-cart-plus me-1"></i> Seleccionar postre
+                                </button>
+                                <button type="button" class="btn btn-danger" id="retirarProducto">
+                                    <i class="bi bi-cart-trash me-1"></i> Retirar postre
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carrito -->
+                <div class="col-12 col-md-6 col-lg-5">
+                    <div class="card shadow-sm rounded-4 overflow-hidden">
+                        <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+                            <span><i class="bi bi-cart3 me-2"></i>Mi carrito de compras</span>
+                            <span id="contadorCarrito" class="badge bg-warning text-dark rounded-pill">0</span>
+                        </div>
+
+                        <div class="card-body">
+                            <p id="carritoVacio" class="text-secondary mb-0">
+                                Tu carrito está vacío.
+                            </p>
+
+                            <ul id="listaCarrito" class="list-group mb-3"></ul>
+
+                            <hr>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5 class="mb-0">Total de compra:</h5>
+                                <h3 id="totalCarrito" class="text-success fw-bold mb-0">$0.00</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TESTIMONIOS ============ -->
+        <section id="testimonios" class="mt-4">
+            <h2 class="text-primary">Testimonios</h2>
+            <p class="text-center text-muted">Esto es lo que dicen quienes visitan mi página</p>
+
+            <div class="row g-3">
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 text-center shadow-sm">
+                        <div class="card-body">
+                            <img src="IMG/testimonio1.jpg"
+                                 class="rounded-circle mx-auto mb-3 foto-testimonio"
+                                 alt="Foto de Ana Martínez">
+                            <h5 class="card-title">Ana Martínez</h5>
+                            <p class="card-text fst-italic">
+                                "Me encanta la página de Elisa, y la sección de cocina y repostería."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 text-center shadow-sm">
+                        <div class="card-body">
+                            <img src="IMG/testimonio2.jpg"
+                                 class="rounded-circle mx-auto mb-3 foto-testimonio"
+                                 alt="Foto de Karla González">
+                            <h5 class="card-title">Karla González</h5>
+                            <p class="card-text fst-italic">
+                                "Me gustó mucho la sección de cine de Elisa y la imagen."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 text-center shadow-sm">
+                        <div class="card-body">
+                            <img src="IMG/testimonio3.jpg"
+                                 class="rounded-circle mx-auto mb-3 foto-testimonio"
+                                 alt="Foto de Luis Marquez">
+                            <h5 class="card-title">Luis Marquez</h5>
+                            <p class="card-text fst-italic">
+                                "Me gusta mucho la sección de música y la recomendación de Elisa."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PASATIEMPOS Y PESTAÑAS ============ -->
+        <section id="pasatiempos" class="p-4 bg-white rounded-4 shadow-sm">
+            <h2 class="text-primary">Cosas que hago en mi tiempo libre</h2>
+            <ul>
+                <li>Hornear pasteles y preparar postres.</li>
+                <li>Ver películas en el cine.</li>
+                <li>Escuchar música.</li>
+                <li>Salir con mis amigos y familia.</li>
+                <li>Probar recetas nuevas.</li>
+            </ul>
+
+            <h3 class="h5 mt-4 mb-3">Conoce más sobre mis gustos</h3>
+            <ul class="nav nav-tabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#cocina" type="button" role="tab">
+                        Cocina
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#cine" type="button" role="tab">
+                        Cine
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#musica" type="button" role="tab">
+                        Música
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content mt-3 p-3 border border-top-0 rounded-bottom">
+                <div class="tab-pane fade show active" id="cocina" role="tabpanel">
+                    <p class="mb-0">Me gusta cocinar, hornear y probar nuevas recetas, especialmente postres.</p>
+                </div>
+                <div class="tab-pane fade" id="cine" role="tabpanel">
+                    <p class="mb-0">Me gusta ir al cine y ver películas. Me gustaría ver <em>Clayface</em> próximamente.</p>
+                </div>
+                <div class="tab-pane fade" id="musica" role="tabpanel">
+                    <p class="mb-0">Me gusta escuchar música y una de mis canciones favoritas es <em>Hungry Eyes</em> de Eric Carmen.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ LISTA ORDENADA DE COMIDAS ============ -->
+        <section id="comidas" class="p-4 bg-white rounded-4 shadow-sm">
+            <h2 class="text-primary">Mis comidas favoritas</h2>
+            <ol class="mb-0">
+                <li>Pasta.</li>
+                <li>Enchiladas.</li>
+                <li>Hamburguesas.</li>
+                <li>Chilaquiles.</li>
+                <li>Postres y tartas.</li>
+            </ol>
+        </section>
+
+        <!-- ============ TABLA DE PLANES ============ -->
+        <section id="planes" class="mt-4">
+            <h2 class="text-primary mb-3">Mis planes para desconectarme</h2>
+            <div class="table-responsive rounded-3 shadow-sm">
+                <table class="table table-bordered table-striped table-hover mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">Tiempo disponible</th>
+                            <th scope="col">Planes</th>
+                            <th scope="col">Qué necesito</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2 horas</td>
+                            <td>Ver una película en casa</td>
+                            <td>Televisión y palomitas</td>
+                        </tr>
+                        <tr>
+                            <td>1 hora</td>
+                            <td>Escuchar música y relajarme</td>
+                            <td>Audífonos y música</td>
+                        </tr>
+                        <tr>
+                            <td>3 horas</td>
+                            <td>Preparar un postre</td>
+                            <td>Ingredientes y utensilios de cocina</td>
+                        </tr>
+                        <tr>
+                            <td>4 horas</td>
+                            <td>Salir con amigos o familia</td>
+                            <td>Tiempo libre y buena compañía</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ============ LISTA INTERACTIVA DE PENDIENTES ============ -->
+        <section id="pendientes" class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+            <h2 class="text-primary">
+                <i class="bi bi-list-check me-1"></i> Mis próximos planes y recetas
+            </h2>
+            <p class="text-muted">Agrega las recetas, películas o actividades que te gustaría hacer.</p>
+
+            <label for="nuevaTarea" class="form-label fw-semibold">Nueva actividad o receta</label>
+            <div class="input-group mb-3">
+                <input type="text"
+                       class="form-control"
+                       id="nuevaTarea"
+                       placeholder="Ej. Hornear pay de limón...">
+                <button type="button" class="btn btn-primary" id="agregarTarea">
+                    <i class="bi bi-plus-circle me-1"></i> Agregar
+                </button>
+            </div>
+
+            <ul id="listaTareas" class="list-group mb-3">
+                <li id="tarea1" class="list-group-item">Preparar pasta casera</li>
+                <li id="tarea2" class="list-group-item">Ver Clayface en el cine</li>
+                <li id="tarea3" class="list-group-item">Hornear un pastel de chocolate</li>
+            </ul>
+
+            <button type="button" class="btn btn-outline-danger" id="eliminarTarea">
+                <i class="bi bi-trash me-1"></i> Eliminar primer pendiente
+            </button>
+        </section>
+
+        <!-- ============ PANEL LATERAL (OFFCANVAS) ============ -->
+        <section class="mt-4">
+            <h2 class="text-primary">Más información sobre mí</h2>
+            <button class="btn btn-primary"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#panelElisa"
+                    aria-controls="panelElisa">
+                <i class="bi bi-person-heart me-1"></i> Conoce más sobre Elisa
+            </button>
+
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="panelElisa" aria-labelledby="tituloPanel">
+                <div class="offcanvas-header bg-info text-white">
+                    <h5 id="tituloPanel" class="offcanvas-title mb-0">Acerca de Elisa</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <p>¡Hola! Soy <strong>Elisa Olivares de la Serna</strong>.</p>
+                    <p>Me apasiona la música, el cine, la cocina y la repostería.</p>
+                    <p>También disfruto escuchar Pop, probar nuevas recetas dulces y pasar tiempo con amigos y familia.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FORMULARIO DE GUSTOS ============ -->
+        <section class="mt-4 p-4 border rounded-4 bg-white shadow-sm">
+            <h2 class="text-center text-primary">¿Qué tanto tenemos en común?</h2>
+            <p class="text-center text-muted">Cuéntame un poco sobre ti y comparte tus gustos.</p>
+
+            <form id="formularioGustos">
+                <label for="nombre" class="form-label fw-semibold">¿Cómo te llamas?</label>
+                <input type="text"
+                       class="form-control mb-3"
+                       id="nombre"
+                       placeholder="Escribe tu nombre"
+                       required>
+
+                <label for="tema" class="form-label fw-semibold">¿Qué tema te gusta más?</label>
+                <select class="form-select mb-3" id="tema" required>
+                    <option value="" selected disabled>Selecciona una opción</option>
+                    <option value="cocina">Cocina</option>
+                    <option value="cine">Cine</option>
+                    <option value="musica">Música</option>
+                    <option value="reposteria">Repostería</option>
+                </select>
+
+                <p class="fw-semibold mb-2">¿Qué haces en tu tiempo libre?</p>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="peliculas" checked>
+                    <label class="form-check-label" for="peliculas">Ver películas</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="musicaCheck">
+                    <label class="form-check-label" for="musicaCheck">Escuchar música</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="cocinar">
+                    <label class="form-check-label" for="cocinar">Cocinar u hornear</label>
+                </div>
+                <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="salir">
+                    <label class="form-check-label" for="salir">Salir con amigos o familia</label>
+                </div>
+
+                <p class="fw-semibold mb-2">¿Qué género musical prefieres?</p>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="musica" id="pop" value="pop" checked>
+                    <label class="form-check-label" for="pop">Pop</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="musica" id="rock" value="rock">
+                    <label class="form-check-label" for="rock">Rock</label>
+                </div>
+                <div class="form-check mb-3">
+                    <input class="form-check-input" type="radio" name="musica" id="otro" value="otro">
+                    <label class="form-check-label" for="otro">Otro género</label>
+                </div>
+
+                <label for="recomendacion" class="form-label fw-semibold">Recomiéndame una película, canción o receta</label>
+                <textarea class="form-control mb-3"
+                          id="recomendacion"
+                          rows="3"
+                          placeholder="Escribe aquí tu recomendación..."></textarea>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-send me-1"></i> Enviar respuestas
+                    </button>
+                    <button type="reset" class="btn btn-secondary">
+                        <i class="bi bi-arrow-counterclockwise me-1"></i> Limpiar formulario
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- ============ MENSAJE FINAL ============ -->
+        <div class="alert alert-success mt-4 shadow-sm" role="alert">
+            <i class="bi bi-heart-fill me-2"></i>
+            ¡Gracias por visitar mi página! Espero que hayas conocido un poco más sobre mis gustos.
+        </div>
+
+        <!-- ============ FOOTER ============ -->
+        <footer class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-4 p-3 bg-dark text-white rounded-3 shadow">
+            <div>
+                <p class="mb-0 fw-semibold">Página de Elisa</p>
+                <small class="text-white-50">© 2026 Elisa Olivares de la Serna</small>
+            </div>
+
+            <!-- Íconos de redes sociales (puedes cambiar # por tus enlaces reales) -->
+            <div class="redes-sociales d-flex gap-3">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="instagram" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="tiktok" aria-label="TikTok">
+                    <i class="bi bi-tiktok"></i>
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="facebook" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="youtube" aria-label="YouTube">
+                    <i class="bi bi-youtube"></i>
+                </a>
+            </div>
+
+            <a href="#inicio" class="btn btn-light btn-sm fw-semibold">
+                <i class="bi bi-arrow-up me-1"></i> Volver al inicio
+            </a>
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT DE BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- CONEXIÓN CON JAVASCRIPT PERSONAL -->
+    <script src="script.js"></script>
+</body>
+</html>
